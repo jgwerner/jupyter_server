@@ -42,6 +42,6 @@ docs/source/other/changelog.md
 # vscode ide stuff
 *.code-workspace
 .history
-.vscode/*
 !.vscode/*.template
 
+config.bat
